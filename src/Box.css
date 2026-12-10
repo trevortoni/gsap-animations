@@ -1,0 +1,4 @@
+.box{
+    width: var(--box-width);
+    height: var(--box-height);
+}
